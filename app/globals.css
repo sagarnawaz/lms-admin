@@ -1,0 +1,127 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Pakistani LMS Theme (light) */
+  --background: #F5F7FA; /* Neutral Background */
+  --foreground: #1A1A1A; /* Font Color Primary */
+  --card: #FFFFFF; /* Card Background */
+  --card-foreground: #1A1A1A;
+  --popover: #FFFFFF;
+  --popover-foreground: #1A1A1A;
+  --primary: #006600; /* Deep Green */
+  --primary-foreground: #FFFFFF;
+  --secondary: #FFD700; /* Golden Yellow */
+  --secondary-foreground: #0F2F0F; /* Dark Green text */
+  --muted: #E5E7EB; /* soft gray */
+  --muted-foreground: #555555; /* Secondary text */
+  --accent: #FF6B35; /* Warm Orange */
+  --accent-foreground: #FFFFFF;
+  --destructive: #DC3545; /* Danger */
+  --destructive-foreground: #FFFFFF;
+  --border: #E5E7EB;
+  --input: #E5E7EB;
+  --ring: #006600; /* focus ring */
+  /* Chart palette (Green + Yellow) */
+  --chart-1: #006600;
+  --chart-2: #FFD700;
+  --chart-3: #FF6B35;
+  --chart-4: #28A745;
+  --chart-5: #8B5CF6;
+  --radius: 0.75rem; /* 12px */
+  /* Sidebar */
+  --sidebar: #006600; /* Deep Green */
+  --sidebar-foreground: #FFFFFF;
+  --sidebar-primary: #FFD700; /* Golden accents */
+  --sidebar-primary-foreground: #0F2F0F;
+  --sidebar-accent: #004d00; /* Hover darker green */
+  --sidebar-accent-foreground: #FFFFFF;
+  --sidebar-border: #004d00;
+  --sidebar-ring: #FFD700;
+}
+
+.dark {
+  /* Pakistani LMS Theme (dark) */
+  --background: #0F2F0F; /* very dark green slate */
+  --foreground: #F5F7FA;
+  --card: #112511;
+  --card-foreground: #F5F7FA;
+  --popover: #112511;
+  --popover-foreground: #F5F7FA;
+  --primary: #28A745; /* Bright Green */
+  --primary-foreground: #0B1A0B;
+  --secondary: #E6C200; /* darker yellow */
+  --secondary-foreground: #0B1A0B;
+  --muted: #1F3A1F;
+  --muted-foreground: #B7C2B7;
+  --accent: #FF8A5B; /* warmer orange */
+  --accent-foreground: #0B1A0B;
+  --destructive: #DC3545;
+  --destructive-foreground: #FFFFFF;
+  --border: #1F3A1F;
+  --input: #1F3A1F;
+  --ring: #28A745;
+  --chart-1: #28A745;
+  --chart-2: #E6C200;
+  --chart-3: #FF8A5B;
+  --chart-4: #8B5CF6;
+  --chart-5: #22C55E;
+  --sidebar: #0F2F0F;
+  --sidebar-foreground: #F5F7FA;
+  --sidebar-primary: #E6C200;
+  --sidebar-primary-foreground: #0B1A0B;
+  --sidebar-accent: #143814;
+  --sidebar-accent-foreground: #F5F7FA;
+  --sidebar-border: #143814;
+  --sidebar-ring: #E6C200;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
